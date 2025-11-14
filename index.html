@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Accessible Photo Gallery</title>
+  <script src="gallery.js" defer></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f7f7f7;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    /* Khung ảnh */
+    figure {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px;
+      border: 2px solid #ccc;
+      background: #fff;
+
+      width: 240px;          /* cố định khung */
+      text-align: center;
+      vertical-align: top;
+      border-radius: 10px;
+    }
+
+    /* Ảnh đồng kích thước */
+    #gallery img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;     /* Không méo ảnh */
+      border-radius: 8px;
+    }
+
+    figcaption {
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    .focus {
+      border: 3px solid #3366ff !important;
+      background: #e8f0ff;
+    }
+
+    .hover {
+      border: 3px solid #ff9933 !important;
+      background: #fff3e6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>My Accessible Interactive Photo Gallery</h1>
+
+  <div id="gallery">
+
+    <figure>
+      <img src="images/img1.jpg" alt="Golden retriever puppy sitting on the grass.">
+      <figcaption>Golden puppy</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/img2.jpg" alt="Gray cat sitting by a window looking outside on a rainy day.">
+      <figcaption>Cat Looking Out the Window</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/img3.jpg" alt="Two colorful parrots perched on a branch in a green forest.">
+      <figcaption>Colorful Parrots</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/img4.jpg" alt="Sea turtle swimming above coral reef underwater.">
+      <figcaption>Sea Turtle</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/img5.jpg" alt="Gray hamster eating sunflower seeds on a pink blanket.">
+      <figcaption>Hamster Eating Seeds</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/img6.jpg" alt="Small brown rabbit sitting in a field of yellow flowers.">
+      <figcaption>Rabbit in a Field of Flowers</figcaption>
+    </figure>
+
+  </div>
+
+</body>
+</html>
